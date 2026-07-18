@@ -1,0 +1,22 @@
+flujo de automatizacion en n8n y telegram
+
+1. ¿Qué evento activa el flujo?
+El flujo se activa mediante un nodo "Webhook" o un disparador
+de base de datos en n8n cada vez que un ciudadano registra un
+nuevo reporte de incidencia o irregularidad en el sistema de veeduría.
+
+2. ¿Qué mensaje se enviaría a Telegram?
+Se enviará una alerta automática al grupo privado de los
+coordinadores con el siguiente texto:Alerta de Veeduría: Se ha
+registrado un nuevo reporte comunitario. ID del caso: #[ID_Reporte].
+Categoría: [Tipo_Incidencia]. Por favor, ingresa al panel administrativo
+para revisar la evidencia.
+
+3. ¿Qué información no debería enviarse por seguridad?
+Para proteger la privacidad y la integridad del ciudadano
+(siguiendo las leyes de protección de datos), NO se enviará:
+- Nombres completos o apellidos del denunciante.
+- Documentos de identidad (cédulas), correos o números telefónicos.
+- Direcciones exactas residenciales (solo se comparte la comuna, barrio
+o sector general).
+- Contraseñas, tokens o datos técnicos del sistema.

@@ -1,0 +1,23 @@
+historias de usuario
+1. Como ciudadano quiero adjuntar fotos y videos en mi reporte para
+ respaldar la denuncia con evidencia visual.
+2. Como ciudadano quiero geolocalizar mi reporte en un mapa para 
+especificar el lugar exacto de la irregularidad.
+3. Como coordinador de veeduría quiero recibir una alerta en Telegram
+para revisar un nuevo reporte de inmediato.
+4. Como miembro del equipo quiero clasificar los reportes por 
+categorías para asignar los casos al comité correspondiente.
+5. Como veedor comunitario quiero exportar un resumen del caso 
+en PDF para presentarlo como prueba ante las autoridades locales.
+
+ordenado de mayor a menor prioridad 
+ 1. Como ciudadano quiero adjuntar fotos y videos en mi reporte para
+  respaldar la denuncia con evidencia visual.
+ 2. Como ciudadano quiero geolocalizar mi reporte en un mapa para
+  especificar el lugar exacto de la irregularidad.
+ 3. Como coordinador de veeduría quiero recibir una alerta en
+  Telegram para revisar un nuevo reporte de inmediato.
+ 4. Como miembro del equipo quiero clasificar los reportes por
+  categorías para asignar los casos al comité correspondiente.
+ 5. Como veedor comunitario quiero exportar un resumen del caso
+  en PDF para presentarlo como prueba ante las autoridades locales.

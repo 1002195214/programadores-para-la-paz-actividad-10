@@ -1,0 +1,28 @@
+1. ¿Qué 2 tareas del backlog harías primero?
+ Tarea 1: Como ciudadano quiero adjuntar fotos y videos en mi
+ reporte para respaldar la denuncia con evidencia visual.
+Tarea 2: Como ciudadano quiero geolocalizar mi reporte en
+ un mapa para especificar el lugar exacto de la irregularidad.
+
+2. ¿Por qué son las más importantes?
+Representan el núcleo del valor (MVP) del sistema. Una denuncia 
+comunitaria sin pruebas visuales pierde fuerza legal y técnica.
+Sin una ubicación geográfica exacta, el equipo de veedores no 
+puede asistir al territorio a verificar los hechos.
+Bloquean el resto del proyecto; no se pueden clasificar, alertar
+ni exportar reportes que no capturan primero datos reales y de calidad.
+
+3. ¿Qué significa para ti que una tarea esté “terminada”?
+Significa que la funcionalidad es completamente operativa, segura y 
+utilizable por el ciudadano en la plataforma real. No implica solamente
+escribir el código, sino asegurar que cumple con todos los estándares
+de calidad del equipo y que está desplegada sin errores.
+
+4. Definición simple de terminado 
+Cumple el objetivo: La función hace exactamente lo que el ciudadano
+necesita.
+No tiene errores: Fue probada en el sistema y funciona correctamente.
+Está guardada en Git: El código limpio y revisado se subió al
+repositorio.
+Está desplegada: La funcionalidad ya está en vivo y disponible para
+los usuarios.
